@@ -7,7 +7,5 @@ PhD student working on soft robotics, additive manufacturing (fused granulate fa
 - **Fused granulate fabrication (FGF)**: multi-material pellet printing and process modelling.
 - **Somatik Systems**: commercialisation of hardware for soft-material printing.
 
-## Public work
-- [somatik-systems](https://github.com/somatik-systems): organization site
 
 Most research code is private while patent and collaboration work is in progress.
